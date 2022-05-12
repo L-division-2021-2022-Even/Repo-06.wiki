@@ -1,5 +1,6 @@
 Name:Shriharsha I Holagannavar<br/>
-SRN:01fe21bcs191
+SRN:01fe21bcs191<br/>
+# Gathering Pertinent Information
 |SI. NO|Components or Parts used<br />[Electronics and Mechanical]|Mechanism/Working principle Identified|Links|
 |------|------------------------|--------------------------------------|-----|
 |1|The crawler:<br />![Image not loaded](http://se.inf.ethz.ch/people/wei/robots/crawler/crawler1.JPG)<br />Electronics: Arduino mega 2560,32 Servo controller,Arduino mega IO expansion V2.1,URM04 V2.0 ultrasonic sensor,A LCD display,Eight Hitec 485HB servo,9V battery,6V 6000mah battery.<br /><br />Mechanical:Various aluminum frames and servo brackets.|When powered on, the robot will do a random walk by first deciding whether to go forward, left or right randomly and then decide how many steps to go in that direction, again, randomly. If the ultrasonic sensor detects an obstacle in front, the robot will stops, and then use the ultrasonic sensor to scan the front 180 degree space to decide the next proper direction to go -- the direction with the most space.|http://se.inf.ethz.ch/people/wei/robots/crawler/crawler.html|
