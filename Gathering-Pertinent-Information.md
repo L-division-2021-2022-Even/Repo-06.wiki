@@ -1,5 +1,3 @@
-Name:Shriharsha I Holagannavar<br/>
-SRN:01fe21bcs191<br/>
 # Gathering Pertinent Information
 |SI. NO|Components or Parts used<br />[Electronics and Mechanical]|Mechanism/Working principle Identified|Links|
 |------|------------------------|--------------------------------------|-----|
