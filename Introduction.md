@@ -19,6 +19,7 @@ We’re stressed. Our planet is stressed. Many are losing hope for solving the c
 2.Biomimicry helps us design generously.<br/>
 Circularity, sustainability, regenerative design—it all means that the things we humans make become a force for restoring air, water, and soil instead of degrading it. Nature uses structure to change functions and also uses passive forms of energy, whereas our inventions have typically use brute force, like mining ancient carbon and a multitude of harmful chemicals. We can create conditions conducive to life, just like nature does.<br/>
 3.Biomimicry gets us to sustainable solutions, faster.<br/>
-Our R&D cycles are slow, and climate change won’t wait—we must look to the biological blueprints that have been successful over millennia to launch groundbreaking ideas, faster. We don’t need to reinvent the strategies that are already here. We just need to learn how to adapt them.
+Our R&D cycles are slow, and climate change won’t wait—we must look to the biological blueprints that have been successful over millennia to launch groundbreaking ideas, faster. We don’t need to reinvent the strategies that are already here. We just need to learn how to adapt them.<br/>
+Reference-https://biomimicry.org/what-is-biomimicry/
 
 
